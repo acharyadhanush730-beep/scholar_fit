@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f6">
+  <title>ScholarFit — Your scholarship companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" data-page="home" aria-label="ScholarFit home">
+        <span class="brand-mark">S</span><span>scholar<span class="brand-fit">fit</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="home">Home</button>
+        <button class="nav-link" data-page="profile">Profile</button>
+        <button class="nav-link" data-page="readiness">Readiness</button>
+        <button class="nav-link" data-page="scholarships">Scholarships</button>
+        <button class="nav-link" data-page="comparison">Comparison</button>
+        <button class="nav-link" data-page="tracker">Application Tracker</button>
+        <div class="more-wrap">
+          <button class="nav-link more-button" id="more-button" aria-expanded="false">More <span class="chevron">⌄</span></button>
+          <div class="more-menu" id="more-menu">
+            <button data-page="assistant"><span class="menu-icon">✳</span>AI Assistant</button>
+            <button data-page="documents"><span class="menu-icon">▤</span>Document Checklist</button>
+            <button data-page="renewal"><span class="menu-icon">↻</span>Renewal Assistant</button>
+          </div>
+        </div>
+      </nav>
+      <button class="mobile-menu-button" id="mobile-menu-button" aria-label="Open navigation">☰</button>
+      <button class="avatar-button" id="header-profile" aria-label="Open profile">S</button>
+    </header>
+
+    <main id="main-content" class="main-content" tabindex="-1"></main>
+
+    <footer class="footer">
+      <span class="footer-brand">scholarfit</span><span>Plan your next step with confidence.</span>
+      <span class="footer-note">Your saved information stays on this device.</span>
+    </footer>
+  </div>
+
+  <button class="floating-ai" id="floating-ai" aria-label="Ask the ScholarFit assistant"><span>✳</span></button>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

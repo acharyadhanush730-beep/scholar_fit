@@ -1,0 +1,12 @@
+{
+  "name": "scholarfit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A student scholarship planning app",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
